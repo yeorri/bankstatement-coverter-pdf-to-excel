@@ -1,0 +1,7 @@
+easyocr
+pdf2image
+opencv-python
+pandas
+openpyxl
+pillow
+tk

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+env/
+
+# Distribution / Build
+build/
+dist/
+*.spec
+
+# Dependencies / Binaries
+poppler/
+model/
+tessdata/
+
+# Debug / Temporary
+debug/
+*.log
+*.png
+temp/
